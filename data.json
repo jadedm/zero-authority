@@ -1,6 +1,6 @@
 {
   "league": "zero authority",
-  "generated_at": "2026-11-30T00:20:38+00:00",
+  "generated_at": "2026-11-30T19:18:04+00:00",
   "settled": [
     1,
     2,
@@ -40,7 +40,7 @@
         "9": 75,
         "10": 60,
         "11": 44,
-        "12": 28
+        "12": 58
       },
       "pos": 1,
       "gap": 0,
@@ -50,13 +50,12 @@
         7,
         9,
         10,
-        11,
-        12
+        11
       ],
-      "wins": 7,
+      "wins": 6,
       "is_last": false,
       "net": 3000,
-      "coffees": 7
+      "coffees": 4
     },
     {
       "team": "Gooner_Psy",
@@ -74,19 +73,20 @@
         "9": 51,
         "10": 60,
         "11": 38,
-        "12": 14
+        "12": 61
       },
       "pos": 2,
       "gap": 15,
       "win_gws": [
         6,
         8,
-        10
+        10,
+        12
       ],
-      "wins": 3,
+      "wins": 4,
       "is_last": false,
       "net": -1000,
-      "coffees": -5
+      "coffees": -2
     },
     {
       "team": "Wizards of \u00d8",
@@ -104,7 +104,7 @@
         "9": 65,
         "10": 53,
         "11": 23,
-        "12": 13
+        "12": 39
       },
       "pos": 3,
       "gap": 26,
@@ -123,5 +123,5 @@
   "win_leaders": [
     "sentinels"
   ],
-  "most_wins": 7
+  "most_wins": 6
 }
