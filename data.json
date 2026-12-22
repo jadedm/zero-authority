@@ -1,6 +1,6 @@
 {
   "league": "zero authority",
-  "generated_at": "2026-12-22T00:39:21+00:00",
+  "generated_at": "2026-12-22T14:06:50+00:00",
   "settled": [
     1,
     2,
@@ -71,7 +71,7 @@
     {
       "team": "Wizards of \u00d8",
       "name": "Satyajeet Kunjeer",
-      "total": 925,
+      "total": 927,
       "weeks": {
         "1": 59,
         "2": 104,
@@ -88,10 +88,10 @@
         "13": 51,
         "14": 55,
         "15": 69,
-        "16": 62
+        "16": 64
       },
       "pos": 2,
-      "gap": 60,
+      "gap": 58,
       "win_gws": [
         1,
         3,
@@ -107,7 +107,7 @@
     {
       "team": "Gooner_Psy",
       "name": "Saiprasad Shankar",
-      "total": 905,
+      "total": 908,
       "weeks": {
         "1": 40,
         "2": 105,
@@ -124,10 +124,10 @@
         "13": 29,
         "14": 48,
         "15": 66,
-        "16": 63
+        "16": 66
       },
       "pos": 3,
-      "gap": 80,
+      "gap": 77,
       "win_gws": [
         6,
         8,
