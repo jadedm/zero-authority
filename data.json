@@ -1,6 +1,6 @@
 {
   "league": "zero authority",
-  "generated_at": "2026-12-28T02:52:33+00:00",
+  "generated_at": "2026-12-28T16:44:46+00:00",
   "settled": [
     1,
     2,
@@ -111,7 +111,7 @@
     {
       "team": "Gooner_Psy",
       "name": "Saiprasad Shankar",
-      "total": 962,
+      "total": 971,
       "weeks": {
         "1": 40,
         "2": 105,
@@ -129,10 +129,10 @@
         "14": 48,
         "15": 66,
         "16": 66,
-        "17": 54
+        "17": 63
       },
       "pos": 3,
-      "gap": 100,
+      "gap": 91,
       "win_gws": [
         6,
         8,
