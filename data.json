@@ -1,6 +1,6 @@
 {
   "league": "zero authority",
-  "generated_at": "2026-12-30T14:23:51+00:00",
+  "generated_at": "2026-12-30T23:39:21+00:00",
   "settled": [
     1,
     2,
@@ -18,11 +18,10 @@
     14,
     15,
     16,
-    17
-  ],
-  "live": [
+    17,
     18
   ],
+  "live": [],
   "rules": {
     "entry": 1000,
     "penalty": 1000,
@@ -34,7 +33,7 @@
     {
       "team": "sentinels",
       "name": "Manish Jadhav",
-      "total": 1087,
+      "total": 1132,
       "weeks": {
         "1": 46,
         "2": 114,
@@ -53,7 +52,7 @@
         "15": 58,
         "16": 90,
         "17": 77,
-        "18": 25
+        "18": 70
       },
       "pos": 1,
       "gap": 0,
@@ -72,12 +71,12 @@
       "wins": 10,
       "is_last": false,
       "net": 3000,
-      "coffees": 11
+      "coffees": 10
     },
     {
       "team": "Wizards of \u00d8",
       "name": "Satyajeet Kunjeer",
-      "total": 1023,
+      "total": 1068,
       "weeks": {
         "1": 59,
         "2": 104,
@@ -96,7 +95,7 @@
         "15": 69,
         "16": 64,
         "17": 68,
-        "18": 28
+        "18": 73
       },
       "pos": 2,
       "gap": 64,
@@ -105,17 +104,18 @@
         3,
         5,
         8,
-        15
+        15,
+        18
       ],
-      "wins": 5,
+      "wins": 6,
       "is_last": false,
       "net": -1000,
-      "coffees": -4
+      "coffees": -2
     },
     {
       "team": "Gooner_Psy",
       "name": "Saiprasad Shankar",
-      "total": 984,
+      "total": 1029,
       "weeks": {
         "1": 40,
         "2": 105,
@@ -134,7 +134,7 @@
         "15": 66,
         "16": 66,
         "17": 63,
-        "18": 17
+        "18": 62
       },
       "pos": 3,
       "gap": 103,
@@ -147,7 +147,7 @@
       "wins": 4,
       "is_last": true,
       "net": -2000,
-      "coffees": -7
+      "coffees": -8
     }
   ],
   "win_leaders": [
